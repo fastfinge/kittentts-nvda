@@ -1,0 +1,12 @@
+kittentts-0.1.0.dist-info/INSTALLER,sha256=5hhM4Q4mYTT9z6QB6PGpUAW81PGNFrYrdXMj4oM_6ak,2
+kittentts-0.1.0.dist-info/METADATA,sha256=Lo6CQEu9Fc820VV8nmCCGLHxoAJvZlOkQDOADh20jXQ,1993
+kittentts-0.1.0.dist-info/RECORD,,
+kittentts-0.1.0.dist-info/REQUESTED,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0
+kittentts-0.1.0.dist-info/WHEEL,sha256=_zCd3N1l69ArxyTb8rzEoP9TpbYXkqRFSNOD5OuxnTs,91
+kittentts-0.1.0.dist-info/direct_url.json,sha256=iy4UN6efbu_E14pTlFcZK-vCKX96ptCxK6vSD2v4H8U,120
+kittentts-0.1.0.dist-info/licenses/LICENSE,sha256=eHqjErk-7oC2NvNWUkad8p79t1giOdapwIhGdVWjx_0,10394
+kittentts-0.1.0.dist-info/top_level.txt,sha256=4mns9rZzDiSrf1qb8knceqr7mu7BOj1KVYOzuAbhZpk,10
+kittentts/__index__.py,sha256=xIG8GVx7tKTi2si_V0GeS4J3S-_cOcAost88LPvMs1o,47
+kittentts/__init__.py,sha256=LaJS-sCz0gG8VXi5YaD5IwTqNSphnHCt2TPdQfYRU8w,229
+kittentts/get_model.py,sha256=IMgML2B_eZ3TRbDE-GwRZSkBHD1FqLl1lgF9MohpsW0,3277
+kittentts/onnx_model.py,sha256=Ox_duNKAH9BzLLmdXBhlwqHDN3Xxm0AHKbN-3CNq60k,4626

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="../style.css" media="screen">
+<title>Kiten TTS 1.0.0</title>
+</head>
+<body>
+<h1>Supertonic TTS for NVDA</h1>
+<p>Warning: this is alpha quality software. Expect issues.</p>
+<p>This add-on provides a synthesizer driver for the Supertonic text-to-speech engine in NVDA.
+Supertonic is a high-performance, on-device TTS powered by ONNX Runtime. However, while extremely fast for its sound quality, it's still not quite fast enough for realtime use. Consider using this for say all, and nothing else.</p>
+<h2>Features</h2>
+<ul>
+<li>High-quality, lightning-fast speech synthesis.</li>
+<li>On-device processing (no internet required).</li>
+<li>Multiple voice styles.</li>
+<li>Control over speech speed and quality.</li>
+</ul>
+<h2>Issues</h2>
+<ul>
+<li>Speed only pretends to work. Increasing speed makes it skip words instead of actually speaking faster.</li>
+<li>Pitch can't be changed</li>
+<li>I suspect we don't need to bundle quite as many Python packages as we do, but NVDA includes weird versions of things and I'm scared</li>
+</ul>
+<h2>Settings</h2>
+<p>The following settings are available in NVDA's Speech settings dialog when Supertonic is selected as the synthesizer:</p>
+<h3>Voice</h3>
+<p>Choose from several available voice styles (M1-M5, F1-F5).</p>
+<h3>Rate (Speech Speed Control)</h3>
+<p>Adjust the speed of the speech.</p>
+<h3>Speech Quality Control</h3>
+<p>Adjust the number of synthesis steps (1-100). Higher values result in better quality but slower synthesis. The default value of 5 provides an excellent balance between speed and quality.</p>
+<h2>Requirements</h2>
+<ul>
+<li>NVDA 2026.1 or later.</li>
+<li>Windows 10/11 (x64).</li>
+</ul>
+</body>
+</html>
